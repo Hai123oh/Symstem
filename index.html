@@ -2,22 +2,41 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>My Simple Web</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 50px;
-        }
-        img {
-            width: 300px;
-            border-radius: 10px;
-        }
-    </style>
+    <title>My Website with Todo</title>
+    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
+
     <h1>Xin chào Docker 🚀</h1>
     <p>Đây là trang web đơn giản triển khai bằng Docker</p>
+
     <img src="conheo1.jpg" alt="Demo Image">
+
+    <!-- Todo List -->
+    <div class="todo-container">
+        <h2>📝 To-Do List</h2>
+        <input type="text" id="todoInput" placeholder="Nhập công việc...">
+        <button onclick="addTodo()">Thêm</button>
+
+        <ul id="todoList"></ul>
+    </div>
+
+    <h2>Bản đồ Đại học Duy Tân</h2>
+
+  <div class="map-wrapper" onclick="openGoogleMaps()">
+    <iframe
+      class="map-iframe"
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1872.371527051798!2d108.16016756616615!3d16.048808389700287!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31421938d61a3ce5%3A0x29d80f3ebddcb44a!2z3DhuqFpIEjhu41pIER1eSBUw6JuIEjDsmEgS2jDoW5oIE5hbQ!5e0!3m2!1svi!2s!4v1700000000000"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen
+    ></iframe>
+
+    <div class="map-overlay"></div>
+  </div>
+
+
+    <script src="./index.js"></script>
+
 </body>
 </html>

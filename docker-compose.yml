@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  web:
+    image: nginx:alpine
+    container_name: hai-web
+    ports:
+      - "8080:80"
+    restart: always
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html
+      - ./conheo1.jpg:/usr/share/nginx/html/conheo1.jpg
+    
